@@ -33,6 +33,13 @@
 # ubuntu:24.04
 
 
-ghcr.io/volcengine/openviking:latest
-node:24-bookworm-slim
+# ghcr.io/volcengine/openviking:latest
+# node:24-bookworm-slim
 
+mysql:8.0.37
+apipark/apipark:v1.9.0-beta
+influxdb:2.6
+grafana/loki:3.2.1
+grafana/grafana:11.3.2
+nsqio/nsq:v1.3.0
+eolinker/apinto-gateway
